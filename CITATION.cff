@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and Zenodo release."
+title: "A beta-cell-derived four-gene signature links type 1 diabetes to autoimmune thyroid disease"
+type: software
+authors:
+  - family-names: "Joo"
+    given-names: "Eun-Young"
+  - family-names: "Park"
+    given-names: "Ji-Sun"
+  - family-names: "Kim"
+    given-names: "Su-Jin"
+  - family-names: "Song"
+    given-names: "Yun Seob"
+  - family-names: "Lee"
+    given-names: "Ji-Eun"
+  - family-names: "Choi"
+    given-names: "Kwang-Sung"
+  - family-names: "Lee"
+    given-names: "Sang Hun"
+date-released: "2026-08-27"
