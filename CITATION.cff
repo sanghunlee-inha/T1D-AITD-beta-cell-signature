@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated manuscript and Zenodo release."
-title: "A beta-cell-derived four-gene signature links type 1 diabetes to autoimmune thyroid disease"
+title: "Pharmacological and cross-tissue validation of a beta-cell-derived four-gene biomarker identifies an IFN–JAK/TYK2–HLA-I axis in type 1 diabetes-associated autoimmune thyroid disease"
 type: software
 authors:
   - family-names: "Joo"
@@ -17,4 +17,5 @@ authors:
     given-names: "Kwang-Sung"
   - family-names: "Lee"
     given-names: "Sang Hun"
-date-released: "2026-08-27"
+date-released: "2026-09-08"
+repository-code: "https://github.com/sanghunlee-inha/T1D-AITD-beta-cell-signature"
