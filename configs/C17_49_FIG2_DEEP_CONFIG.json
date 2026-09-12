@@ -1,0 +1,95 @@
+{
+  "input_result_folder": "C17_48_21_FIG1_SOURCE_NATIVE_FINAL",
+  "states": [
+    "IFN_I",
+    "IFNG",
+    "HLA_I",
+    "ER_UPR",
+    "IL1_TNF_NFKB",
+    "DAMAGE_SUS",
+    "BETA_INTEGRITY"
+  ],
+  "perturbation_axes": [
+    "IFN_I",
+    "IFNG",
+    "HLA_I",
+    "ER_UPR",
+    "IL1_TNF_NFKB",
+    "DAMAGE_SUS"
+  ],
+  "seeds": [
+    101,
+    118,
+    135,
+    152,
+    169
+  ],
+  "model": {
+    "hidden": 64,
+    "latent": 32,
+    "max_epochs": 600,
+    "patience": 80,
+    "learning_rate": 0.002,
+    "weight_decay": 0.03,
+    "noise_sd": 0.08,
+    "mask_fraction": 0.1,
+    "classifier_weight": 0.15
+  },
+  "dynamics": {
+    "default_alpha": 0.5,
+    "single_doses_sd": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "single_time_steps": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10
+    ],
+    "pairwise_doses_sd": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "pairwise_time_steps": [
+      3,
+      7,
+      10
+    ],
+    "main_dose_sd": 1.0,
+    "main_time_step": 7,
+    "sensitivity_alphas": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "sensitivity_schedules": [
+      "sustained",
+      "pulse"
+    ],
+    "sensitivity_dose_sd": 1.0,
+    "sensitivity_time_step": 7
+  },
+  "statistics": {
+    "bootstrap_reps": 10000,
+    "random_direction_null_n": 5000,
+    "fdr_alpha": 0.05
+  },
+  "virtual_cohort": {
+    "n": 100000,
+    "time_step": 7,
+    "dose_max_sd": 2.0,
+    "batch": 5000,
+    "preview_n": 10000
+  },
+  "figure": {
+    "dpi": 600,
+    "font_size": 23,
+    "panel_label_size": 26
+  }
+}

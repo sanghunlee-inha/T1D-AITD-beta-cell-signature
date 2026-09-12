@@ -1,0 +1,67 @@
+{
+  "release": "V3 working reproducibility package",
+  "date": "2026-09-12",
+  "locked_panel": [
+    "DMRTA1",
+    "PNOC",
+    "GTF2H1",
+    "RELL1"
+  ],
+  "beta_cell_cohort": {
+    "N": 71,
+    "control": 38,
+    "AAB": 19,
+    "T1D": 14,
+    "primary_supervised_N": 52
+  },
+  "full4": {
+    "oof_auc": 0.934,
+    "oof_auc_ci95": [
+      0.857,
+      0.985
+    ],
+    "loso_hpap_to_npod_auc": 1.0,
+    "loso_npod_to_hpap_auc": 0.87,
+    "loso_mean_auc": 0.935,
+    "matched_random_panels": 2000,
+    "empirical_p": 0.0005
+  },
+  "nested_de_novo": {
+    "permissive_auc": 0.718,
+    "strict_auc": 0.711,
+    "locked_gene_selection_frequency": {
+      "DMRTA1": "0/150",
+      "PNOC": "0/150",
+      "GTF2H1": "0/150",
+      "RELL1": "0/150"
+    }
+  },
+  "thyroid": {
+    "HRA001684": {
+      "full4_auc": 0.071,
+      "ci95": [
+        0.017,
+        0.144
+      ],
+      "interpretation": "inverse association"
+    },
+    "GSE138198": {
+      "full4_auc": 0.458,
+      "ci95": [
+        0.167,
+        0.771
+      ],
+      "interpretation": "no significant directional transfer"
+    }
+  },
+  "perturbation": {
+    "dual_engine_spearman_rho": 0.929,
+    "virtual_states": 100000,
+    "robust_failure_pct": 0.62
+  },
+  "TYK2_reversal_pct": {
+    "HLA_I": 94.4,
+    "immunoproteasome": 97.8,
+    "type_I_IFN": 90.8
+  }
+}

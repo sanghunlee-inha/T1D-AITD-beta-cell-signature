@@ -1,0 +1,14 @@
+path_or_component	purpose	status
+src/analysis/T1D_AITD_V3_REANALYSIS.py	core V3 nested discovery + frozen transfer	INCLUDED
+src/analysis/T1D_AITD_V3_DEEP_REANALYSIS.py	deep audit / claim gates	INCLUDED
+src/data/BUILD_PRIMARY71_GENE_MATRIX.py	71-donor input matrix reconstruction	INCLUDED
+src/perturbation/C17_49_FIG2_DEEP_VIRTUAL_CELL.py	nonlinear perturbation engine component	INCLUDED
+C17_50 direction-locked runner	final second-stage dual-engine direction lock	MISSING_ADD_FROM_LOCAL
+upstream LINCS analysis	compound scoring / cross-release / MoA enrichment	MISSING_ADD_FROM_LOCAL
+TYK2 reversal analysis	HLA-I / immunoproteasome / type-I IFN reversal	MISSING_ADD_FROM_LOCAL
+T1D Exchange clinical analysis	cross-sectional + longitudinal Cox/GEE	MISSING_ADD_FROM_LOCAL
+src/figures/T1D_AITD_V3_FIG3_REBUILD.py	Fig. 3 plotting	INCLUDED
+src/figures/T1D_AITD_V3_FIG4_REBUILD.py	Fig. 4 plotting	INCLUDED
+src/figures/T1D_AITD_V3_FIG5_REBUILD.py	Fig. 5 plotting	INCLUDED
+src/figures/T1D_AITD_V3_FIG6_REBUILD.py	Fig. 6 plotting	INCLUDED
+src/figures/T1D_AITD_V3_FIG8_G_REBUILD.py	Fig. 8G plotting	INCLUDED

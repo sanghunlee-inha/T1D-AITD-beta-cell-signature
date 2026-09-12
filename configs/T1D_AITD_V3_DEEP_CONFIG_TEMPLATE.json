@@ -1,0 +1,32 @@
+{
+  "beta": {
+    "expr": "C:\\PATH\\TO\\BETA_DONOR_EXPRESSION.tsv",
+    "meta": "C:\\PATH\\TO\\BETA_METADATA.tsv",
+    "sample_col": "sample_id",
+    "donor_col": "donor_id",
+    "stage_col": "disease_status",
+    "source_col": "source",
+    "gene_col": "gene"
+  },
+  "hra001684": {
+    "expr": "C:\\PATH\\TO\\HRA001684_EXPRESSION.tsv",
+    "meta": "C:\\PATH\\TO\\HRA001684_METADATA.tsv",
+    "sample_col": "sample_id",
+    "label_col": "disease_status",
+    "gene_col": "gene"
+  },
+  "gse138198": {
+    "expr": "C:\\PATH\\TO\\GSE138198_EXPRESSION.tsv",
+    "meta": "C:\\PATH\\TO\\GSE138198_METADATA.tsv",
+    "sample_col": "sample_id",
+    "label_col": "disease_status",
+    "gene_col": "gene"
+  },
+  "scrna": {
+    "h5ad": "C:\\PATH\\TO\\HASHIMOTO_THYROID_SINGLE_CELL.h5ad",
+    "donor_col": "donor_id",
+    "cell_type_col": "cell_type",
+    "disease_col": "disease"
+  },
+  "deconv_reference": "C:\\PATH\\TO\\THYROID_CELLTYPE_REFERENCE.tsv"
+}

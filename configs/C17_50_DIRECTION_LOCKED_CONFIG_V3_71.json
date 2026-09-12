@@ -1,0 +1,104 @@
+{
+  "human_result_folder": "12_V3_FIG1_71_STATE_DIRECT",
+  "c17_49_folder": "13_V3_FIG2_71_C17_49",
+  "states": [
+    "IFN_I",
+    "IFNG",
+    "HLA_I",
+    "ER_UPR",
+    "IL1_TNF_NFKB",
+    "DAMAGE_SUS",
+    "BETA_INTEGRITY"
+  ],
+  "perturbation_axes": [
+    "IFN_I",
+    "IFNG",
+    "HLA_I",
+    "ER_UPR",
+    "IL1_TNF_NFKB",
+    "DAMAGE_SUS"
+  ],
+  "seeds": [
+    101,
+    118,
+    135,
+    152,
+    169
+  ],
+  "direction_lock": {
+    "min_abs_standardized_median_difference": 0.1,
+    "require_source_concordance_when_evaluable": true
+  },
+  "ridge_engine": {
+    "alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "bootstrap_models": 100,
+    "default_alpha": 0.35,
+    "sensitivity_alphas": [
+      0.2,
+      0.35,
+      0.5
+    ]
+  },
+  "manifold_engine": {
+    "default_alpha": 0.5,
+    "sensitivity_alphas": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  "single_axis": {
+    "doses_sd": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "time_steps": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10
+    ],
+    "main_dose_sd": 1.0,
+    "main_time_step": 7
+  },
+  "pairwise": {
+    "doses_sd": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "time_steps": [
+      7,
+      10
+    ],
+    "main_dose_sd": 1.0,
+    "main_time_step": 7
+  },
+  "statistics": {
+    "bootstrap_reps": 10000,
+    "random_direction_null_n": 5000,
+    "fdr_alpha": 0.05
+  },
+  "virtual_cohort": {
+    "n": 100000,
+    "dose_max_sd": 2.0,
+    "time_step": 7,
+    "batch": 5000,
+    "preview_n": 12000
+  },
+  "figure": {
+    "dpi": 600,
+    "font_size": 23,
+    "panel_label_size": 26
+  }
+}

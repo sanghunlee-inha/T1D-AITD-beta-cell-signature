@@ -1,0 +1,15 @@
+name: t1d-aitd-v3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - joblib
+  - openpyxl
+  - pyarrow
+  - pip
