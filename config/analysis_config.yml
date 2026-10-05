@@ -1,0 +1,15 @@
+seed: 20260912
+python_version: "3.11.16"
+t1d_cohorts:
+  - GSE30210
+  - GSE9006
+  - GSE156035
+ht_bulk: HRA001684
+single_cell: GSE192580
+spatial_discovery: GSE248205
+spatial_external: GSE230424
+spatial_topics: 12
+prespecified_b_plasma_topics:
+  - T8
+  - T9
+null_sets: 50000

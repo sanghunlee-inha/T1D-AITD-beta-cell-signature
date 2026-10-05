@@ -1,15 +1,17 @@
-name: t1d-aitd-v3
+name: t1d_ht_bcell
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
-  - numpy
-  - pandas
-  - scipy
-  - scikit-learn
-  - statsmodels
-  - matplotlib
-  - joblib
-  - openpyxl
-  - pyarrow
+  - python=3.11.16
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - statsmodels>=0.14
+  - scikit-learn>=1.4
+  - matplotlib>=3.8
+  - pyyaml>=6.0
   - pip
+  - pip:
+      - anndata>=0.10
+      - scanpy>=1.10
+      - scvi-tools>=1.2

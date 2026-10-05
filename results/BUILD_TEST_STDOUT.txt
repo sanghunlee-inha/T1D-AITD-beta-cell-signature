@@ -1,0 +1,93 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "python_version_short": "3.13.5",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "anndata": null,
+    "scanpy": null,
+    "scvi-tools": null,
+    "PyYAML": "6.0.3"
+  }
+}
+              pathway  k  meta_hedges_g  meta_ci_low  meta_ci_high   meta_p  meta_q_BH  I2_percent        Q  Q_df  tau2_DL  cohort_same_direction
+               B_CELL  3       0.514716     0.177885      0.851547 0.002744   0.021948    0.000000 1.797641     2 0.000000                   True
+             JAK_STAT  3       0.428343     0.061032      0.795654 0.022273   0.089093   15.694433 2.372323     2 0.016746                   True
+               T_CELL  3       0.335937     0.002576      0.669299 0.048252   0.128672    0.000000 0.957922     2 0.000000                   True
+                HLA_I  3       0.298649    -0.052576      0.649873 0.095593   0.191187    9.088155 2.199933     2 0.008934                   True
+           HLA_II_APC  3      -0.222825    -0.554690      0.109040 0.188171   0.301074    0.000000 0.629613     2 0.000000                   True
+                IFN_I  3       0.121431    -0.210069      0.452930 0.472780   0.630373    0.000000 1.119549     2 0.000000                  False
+CYTOKINE_INFLAMMATION  3       0.069638    -0.261928      0.401205 0.680592   0.777820    0.000000 1.571693     2 0.000000                  False
+               IFN_II  3       0.055779    -0.497852      0.609409 0.843459   0.843459   62.690074 5.360504     2 0.149838                  False
+
+Saved: /mnt/data/T1D_HT_BCell_Spatial_Reproducibility_v1/results/SYSTEMIC_PATHWAY_RANDOM_EFFECTS_META.tsv
+                           check  observed                       expected    tolerance status
+            B_CELL meta Hedges g  0.514716                       0.514716 1.000000e-12   PASS
+              B_CELL meta CI low  0.177885                       0.177885 1.000000e-12   PASS
+             B_CELL meta CI high  0.851547                       0.851547 1.000000e-12   PASS
+                   B_CELL meta p  0.002744                       0.002744 1.000000e-12   PASS
+                     B_CELL BH q  0.021948                       0.021948 1.000000e-12   PASS
+                       B_CELL I2  0.000000                            0.0 1.000000e-10   PASS
+                  HRA HC3 output       NaN optional processed-data output          NaN   HOLD
+Spatial exact-permutation output       NaN optional processed-data output          NaN   HOLD
+{
+  "PASS": 6,
+  "FAIL": 0,
+  "HOLD": 2,
+  "overall": "PASS_WITH_HOLDS"
+}
+
+>>> /opt/pyvenv/bin/python /mnt/data/T1D_HT_BCell_Spatial_Reproducibility_v1/scripts/00_capture_environment.py
+
+>>> /opt/pyvenv/bin/python /mnt/data/T1D_HT_BCell_Spatial_Reproducibility_v1/scripts/01_t1d_random_effects_meta.py
+
+>>> /opt/pyvenv/bin/python /mnt/data/T1D_HT_BCell_Spatial_Reproducibility_v1/scripts/99_audit_expected_results.py
+
+CORE REPRODUCIBILITY PIPELINE COMPLETE
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.

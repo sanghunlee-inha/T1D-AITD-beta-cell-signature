@@ -1,0 +1,32 @@
+{
+  "python_version": "3.11.16",
+  "t1d_meta": {
+    "B_CELL": {
+      "meta_hedges_g": 0.5147161197211815,
+      "meta_ci_low": 0.17788496253154312,
+      "meta_ci_high": 0.8515472769108199,
+      "meta_p": 0.0027435328887971456,
+      "meta_q_BH": 0.021948263110377165,
+      "I2_percent": 0.0
+    }
+  },
+  "hra001684": {
+    "ht_n": 16,
+    "non_ht_n": 50,
+    "beta": 2.7,
+    "ci_low": 2.41,
+    "ci_high": 2.99,
+    "p": 2e-05,
+    "matched_null_p": 2e-05
+  },
+  "spatial_gse248205": {
+    "ht_slides": 3,
+    "control_slides": 2,
+    "prespecified_topics": [
+      "T8",
+      "T9"
+    ],
+    "aggregate_delta": 0.139,
+    "exact_permutation_p": 0.1
+  }
+}

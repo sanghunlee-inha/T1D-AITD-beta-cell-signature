@@ -1,21 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated manuscript and Zenodo release."
-title: "Pharmacological and cross-tissue validation of a beta-cell-derived four-gene biomarker identifies an IFN–JAK/TYK2–HLA-I axis in type 1 diabetes-associated autoimmune thyroid disease"
+message: "If you use this code, please cite the associated manuscript."
+title: "T1D–HT B-cell program reproducibility code"
 type: software
 authors:
-  - family-names: "Joo"
-    given-names: "Eun-Young"
-  - family-names: "Park"
-    given-names: "Ji-Sun"
-  - family-names: "Kim"
-    given-names: "Su-Jin"
-  - family-names: "Song"
-    given-names: "Yun Seob"
-  - family-names: "Lee"
-    given-names: "Ji-Eun"
-  - family-names: "Choi"
-    given-names: "Kwang-Sung"
-  - family-names: "Lee"
-    given-names: "Sang Hun"
-date-released: "2026-09-08"
-repository-code: "https://github.com/sanghunlee-inha/T1D-AITD-beta-cell-signature"
+  - family-names: Joo
+    given-names: Eun Young
+  - family-names: Lee
+    given-names: Sang Hun
+version: 0.1.0
+date-released: 2026-10-05
